@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: node-app
+  name: node-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: node-app
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: node-app
+    spec:
+      containers:
+      - image: rajnishbhatia19/nodejs-monitoring-docker-k8s
+        name: nodejs-monitoring-docker-k8s
+        resources: {}
+status: {}
